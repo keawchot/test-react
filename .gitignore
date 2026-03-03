@@ -1,0 +1,12 @@
+node_modules
+.expo
+.expo-shared
+dist
+ios/build
+ios/.xcode.env.local
+ios/testreact.xcodeproj/xcuserdata
+ios/testreact.xcworkspace/xcuserdata
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
